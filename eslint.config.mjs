@@ -1,9 +1,9 @@
 import { defineConfig, globalIgnores } from "eslint/config";
-import nextVitals from "eslint-config-next/core-web-vitals";
+import extendS from "@abasync/eslint-config/next";
 import nextTs from "eslint-config-next/typescript";
 
 const eslintConfig = defineConfig([
-  ...nextVitals,
+  ...extendS,
   ...nextTs,
   // Override default ignores of eslint-config-next.
   globalIgnores([
